@@ -1,33 +1,33 @@
 {
   "special_stories_remaining": 0,
   "special_style": "more emotional story, 1:30-1:45 long",
-  "next_upload_date": "2026-12-31",
+  "next_upload_date": "2027-01-02",
   "recent_voices": [
-    "bf_emma",
     "af_nicole",
     "bm_george",
     "af_bella",
-    "am_puck"
+    "am_puck",
+    "am_michael"
   ],
   "recent_tones": [
-    "dramatic twist",
     "eerie",
     "wholesome",
     "awkward",
-    "funny"
+    "funny",
+    "emotional"
   ],
   "recent_title_styles": [
-    "nobody knows that I",
     "question",
     "number-led + emoji",
     "quote-style line",
-    "plain statement + emoji"
+    "plain statement + emoji",
+    "question"
   ],
   "recent_backgrounds": [
-    "parkour_01.mp4@39",
     "parkour_01.mp4@144",
     "parkour_01.mp4@350",
     "parkour_01.mp4@548",
-    "parkour_01.mp4@290"
+    "parkour_01.mp4@290",
+    "parkour_01.mp4@449"
   ]
 }
